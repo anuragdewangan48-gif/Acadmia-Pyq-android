@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* High-contrast Obsidian / Zinc Dark Mode inspired by sleek editorial portfolios */
+.dark {
+  color-scheme: dark;
+}
+
+.dark .bg-white,
+.dark .bg-white\/80,
+.dark .bg-white\/85,
+.dark .bg-white\/90,
+.dark .bg-white\/95 {
+  background-color: rgba(17, 17, 20, 0.92);
+  border-color: rgba(39, 39, 42, 0.9);
+}
+
+.dark .bg-slate-50,
+.dark .bg-slate-50\/70,
+.dark .bg-slate-50\/80,
+.dark .bg-slate-50\/90 {
+  background-color: rgba(24, 24, 27, 0.85);
+  border-color: rgba(39, 39, 42, 0.85);
+}
+
+.dark .bg-slate-100,
+.dark .bg-slate-100\/70,
+.dark .bg-slate-100\/80,
+.dark .bg-slate-100\/90 {
+  background-color: rgba(32, 32, 36, 0.92);
+  border-color: rgba(63, 63, 70, 0.75);
+}
+
+.dark .border-white,
+.dark .border-white\/80,
+.dark .border-white\/90,
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-200\/70,
+.dark .border-slate-200\/80 {
+  border-color: rgba(39, 39, 42, 0.95);
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  color: #fafafa;
+}
+
+.dark .text-slate-700 {
+  color: #d4d4d8;
+}
+
+.dark .text-slate-600,
+.dark .text-slate-500 {
+  color: #a1a1aa;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  color: #fafafa;
+}
+
+.dark option {
+  background-color: #111114;
+  color: #fafafa;
+}
+
+/* Late-Night Exam Mode: warm sepia eye-care palette */
+.theme-exam > div {
+  background-color: #f6efe2;
+  color: #362a1e;
+}
+
+.theme-exam header,
+.theme-exam footer {
+  background-color: rgba(251, 246, 236, 0.96);
+  border-color: #e4d6be;
+}
+
+.theme-exam .bg-white,
+.theme-exam .bg-white\/80,
+.theme-exam .bg-white\/85,
+.theme-exam .bg-white\/90,
+.theme-exam .bg-white\/95 {
+  background-color: #fbf6ec;
+  border-color: #e4d6be;
+}
+
+.theme-exam .bg-slate-50,
+.theme-exam .bg-slate-50\/80,
+.theme-exam .bg-slate-100,
+.theme-exam .bg-slate-100\/80 {
+  background-color: #efe5d3;
+  border-color: #dfd0b6;
+}
+
+.theme-exam .text-slate-900,
+.theme-exam .text-slate-800 {
+  color: #2f2419;
+}
+
+.theme-exam .text-slate-600,
+.theme-exam .text-slate-500 {
+  color: #6b5845;
+}
